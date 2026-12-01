@@ -1,1 +1,1 @@
-Canopti 0.3.0, app commit 7aa3b9b, rules commit 1216e52, built 2026-11-30 19:54
+Canopti 0.3.0 (for canopti.ca), app commit 7aa3b9b, rules 2026.11.30-1, built 2026-11-30 21:27
