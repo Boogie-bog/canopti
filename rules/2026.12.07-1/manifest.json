@@ -1,0 +1,1057 @@
+{
+ "rulesVersion": "2026.12.07-1",
+ "schemaVersion": "1.0",
+ "minAppVersion": "0.2.0",
+ "previousVersion": "2026.12.03-1",
+ "releasedOn": "2026-12-07",
+ "benefitYear": "2026-27",
+ "taxYear": 2026,
+ "changelog": [
+  {
+   "en": "Programs for every household: help when you lose a job, fall ill, care for someone, retire, lose a loved one, study, or renovate, in every province and territory.",
+   "fr": "Des programmes pour tous les ménages : de l'aide en cas de perte d'emploi, de maladie, de proche aidance, de retraite, de deuil, d'études ou de rénovation, dans chaque province et territoire."
+  },
+  {
+   "en": "Planning, rethought: one “Left each month” everywhere, the same home priced in each place, a clearer Find the best scenario with “Pay off my debts”, CPP and OAS by start age, birth or adoption, and answers kept between planners.",
+   "fr": "La planification, repensée : un seul « Reste chaque mois » partout, le même logement chiffré à chaque endroit, un meilleur scénario plus clair avec « Rembourser mes dettes », le RPC et la SV selon l’âge du début, naissance ou adoption, et des réponses gardées d’un planificateur à l’autre."
+  },
+  {
+   "en": "Clearer questions on disability, medical costs and child care.",
+   "fr": "Questions plus claires sur le handicap, les frais médicaux et la garde d'enfants."
+  },
+  {
+   "en": "Fewer questions: answers worked out from others, and questions asked only when they apply.",
+   "fr": "Moins de questions : des réponses déduites des autres, et des questions posées seulement quand elles s'appliquent."
+  },
+  {
+   "en": "Adoption and fertility costs are asked only after a yes.",
+   "fr": "Les frais d'adoption et de fertilité ne sont demandés qu'après un oui."
+  },
+  {
+   "en": "Disability tax credit: an adult approved for it qualifies too.",
+   "fr": "Crédit d'impôt pour personnes handicapées : un adulte admissible y a droit aussi."
+  },
+  {
+   "en": "Every adult's date of birth, for Old Age Security from 65.",
+   "fr": "La date de naissance de chaque adulte, pour la Sécurité de la vieillesse dès 65 ans."
+  },
+  {
+   "en": "Seniors' programs (NL Seniors' Benefit, Manitoba's seniors' school tax rebate), Manitoba's renters and homeowners credits, the NL income supplement for every household, Job Bank wages by occupation and region, and property tax for 12 more cities.",
+   "fr": "Programmes pour aînés (Prestation pour aînés de T.-N.-L., remise de taxes scolaires pour aînés du Manitoba), crédits pour locataires et propriétaires du Manitoba, supplément de revenu de T.-N.-L. pour tous les ménages, salaires du Guichet-Emplois par profession et région, et taxes foncières de 12 autres villes."
+  },
+  {
+   "en": "Property tax for 43 cities, Coquitlam's recreation financial assistance, and every figure source in English and French.",
+   "fr": "Taxe foncière de 43 villes, l'aide financière aux loisirs de Coquitlam, et chaque source en français et en anglais."
+  },
+  {
+   "en": "Every municipality of 10,000 people or more (423), each with its basic basket and rent area; questions grouped in seven topics.",
+   "fr": "Toutes les municipalités de 10 000 habitants ou plus (423), chacune avec son panier de base et son secteur locatif; questions regroupées en sept sujets."
+  },
+  {
+   "en": "Canopti's first rules: income tax for 2026 and 2027 with the pension, disability, age and dividend credits of every province and territory (from the 2026 TD1 forms), payroll contributions, registered plan limits, sales taxes, living costs by region, property tax and public pensions.",
+   "fr": "Premières règles de Canopti : l'impôt sur le revenu de 2026 et de 2027 avec les crédits pour pension, invalidité, âge et dividendes de chaque province et territoire (d'après les formulaires TD1 de 2026), les cotisations sur la paie, les plafonds des régimes enregistrés, les taxes de vente, le coût de la vie par région, la taxe foncière et les pensions publiques."
+  },
+  {
+   "en": "Figures corrected on their official pages: Quebec's infertility treatment tax credit (the rate now falls one point for each income bracket, as Finances Québec publishes it), Saskatoon's Leisure Access and low-income bus pass (2026 income limits) and Yukon's Kids Recreation Fund (2026 income limits). Sources and explanations made clearer for 19 other programs, without changing their figures.",
+   "fr": "Chiffres corrigés d'après leurs pages officielles : crédit d'impôt pour traitement de l'infertilité du Québec (le taux baisse maintenant d'un point par tranche de revenu, comme le publie le ministère des Finances), Leisure Access et laissez-passer d'autobus à faible revenu de Saskatoon (seuils de revenu 2026) et Fonds de loisirs pour enfants du Yukon (seuils de revenu 2026). Sources et explications précisées pour 19 autres programmes, sans changement de chiffres.",
+   "programIds": [
+    "qc.infertility-credit",
+    "sk.saskatoon.leisure-access",
+    "sk.saskatoon.low-income-bus-pass",
+    "yt.kids-recreation-fund"
+   ]
+  },
+  {
+   "en": "Income tests re-read on official pages and completed: 86 programs changed. A family whose income is above a limit no longer sees the program, even before every question is answered. Solidarity credit, children's dental care, work premium, children's activities credit, RDSP grant, dental care plan, groceries benefit, medical credit and many city programs corrected.",
+   "fr": "Critères de revenu relus sur les pages officielles et complétés : 86 programmes modifiés. Une famille dont le revenu dépasse une limite ne voit plus le programme, même avant d'avoir répondu à toutes les questions. Corrections : crédit pour solidarité, soins dentaires pour enfants, prime au travail, crédit pour activités des enfants, subvention du REEI, régime de soins dentaires, allocation pour l'épicerie, crédit pour frais médicaux et plusieurs programmes municipaux.",
+   "programIds": [
+    "ab.calgary.fair-entry",
+    "ab.calgary.low-income-pass",
+    "ab.child-care-subsidy",
+    "ab.child-health-benefit",
+    "ab.edmonton.leisure-access",
+    "ab.edmonton.ride-transit",
+    "ab.lethbridge.fee-assistance",
+    "ab.red-deer.fee-assistance",
+    "ab.st-albert.subsidy",
+    "bc.abbotsford.subsidy",
+    "bc.affordable-child-care-benefit",
+    "bc.burnaby.fair-play",
+    "bc.education-savings-grant",
+    "bc.free-ivf",
+    "bc.healthy-kids",
+    "bc.kelowna.financial-assistance",
+    "bc.kidsport",
+    "bc.nanaimo.leap",
+    "bc.port-coquitlam.financial-assistance",
+    "bc.richmond.fee-subsidy",
+    "bc.surrey.leisure-access",
+    "fed.canada-disability-benefit",
+    "fed.cdcp",
+    "fed.cgeb",
+    "fed.connecting-families",
+    "fed.medical-expenses",
+    "fed.rdsp-grant",
+    "fed.student-grant-dependants",
+    "mb.child-care-subsidy",
+    "mb.disability-supports",
+    "mb.eia",
+    "mb.opti-care",
+    "mb.prenatal-benefit",
+    "mb.rent-assist",
+    "mb.winnipeg.recreation-fee-assistance",
+    "mb.winnipeg.winnpass",
+    "nb.childcare-assistance",
+    "nb.healthy-smiles-clear-vision",
+    "nb.saint-john.pro-kids",
+    "nl.child-care-subsidy",
+    "nl.disability-amount",
+    "nl.disability-benefit",
+    "nl.income-supplement",
+    "nl.st-johns.financial-support",
+    "nl.st-johns.real",
+    "ns.child-care-subsidy",
+    "ns.halifax.recreation-access",
+    "on.acsd",
+    "on.adoption-custody-subsidies",
+    "on.aurora.fair-access",
+    "on.brampton.activeassist",
+    "on.child-care-fee-subsidy",
+    "on.energy-property-tax-credit",
+    "on.guelph.free-to-grow",
+    "on.hamilton.fare-assist",
+    "on.hamilton.recreation-assistance",
+    "on.kitchener.leisure-access",
+    "on.london.play-your-way",
+    "on.mississauga.affordable-transit",
+    "on.niagara-falls.fee-assistance",
+    "on.northern-energy-credit",
+    "on.oakville.recreation-connection",
+    "on.ohip-plus",
+    "on.oshawa.recreation-fee-assistance",
+    "on.ottawa.equipass",
+    "on.ottawa.hand-in-hand",
+    "on.sales-tax-credit",
+    "on.toronto.fair-pass",
+    "on.toronto.welcome-policy",
+    "on.york-region.play",
+    "pe.child-care-subsidy",
+    "pe.dental-health",
+    "pe.family-health-benefit-drug",
+    "pe.summer-food",
+    "qc.activities-credit",
+    "qc.gatineau.sto-income-fare",
+    "qc.quebec-city.equimobilite",
+    "qc.ramq-dental-children",
+    "qc.solidarity-credit",
+    "qc.special-payment-2026",
+    "qc.work-premium",
+    "sk.employment-incentive",
+    "sk.family-health-benefits",
+    "sk.income-support",
+    "sk.regina.affordable-access",
+    "yt.kids-recreation-fund"
+   ]
+  },
+  {
+   "en": "Information for the planners and helpers: parental leave plans, education and disability savings, agencies, reviews of decisions, past years and special situations. Clearer wording for social assistance.",
+   "fr": "Information pour les outils de planification et d'aide : régimes de congé parental, épargne-études et épargne-invalidité, organismes, révisions de décisions, années passées et situations particulières. Formulation plus claire pour l'aide sociale.",
+   "programIds": []
+  },
+  {
+   "en": "All 182 programs in the catalogue, for every province, territory and catalogued city, with official CRA payment dates for November 2026 to December 2027. Draft figures, not yet reviewed by a second person.",
+   "fr": "Les 182 programmes du catalogue, pour toutes les provinces, tous les territoires et les villes répertoriées, avec les dates de paiement officielles de l'ARC de novembre 2026 à décembre 2027. Chiffres provisoires, pas encore vérifiés par une deuxième personne.",
+   "programIds": []
+  },
+  {
+   "en": "First rules package: Canada child benefit, Allocation famille, Quebec childcare credit and Quebec City's cloth-diaper subsidy. Draft figures, not yet reviewed by a second person.",
+   "fr": "Premier jeu de règles : Allocation canadienne pour enfants, Allocation famille, crédit d'impôt du Québec pour frais de garde et subvention de la Ville de Québec pour les couches lavables. Chiffres provisoires, pas encore vérifiés par une deuxième personne.",
+   "programIds": [
+    "fed.ccb",
+    "qc.allocation-famille",
+    "qc.childcare-credit",
+    "qc.quebec-city.cloth-diapers"
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "actions.json",
+   "sha256": "07eff23a56420afdc2a06b1b5578c5583db4d2133a56abc079c4e5f123fe9401",
+   "bytes": 77846
+  },
+  {
+   "path": "cities/AB.json",
+   "sha256": "c84424342459d0441ab074aa3ee80699f0229af7a401e63b112a441cf7e2807b",
+   "bytes": 19006,
+   "jurisdiction": "AB"
+  },
+  {
+   "path": "cities/BC.json",
+   "sha256": "1fd6aaee13fa2089ab53e2cd1026cd69f4d25deb8a6b9ca50bdd6ced83624437",
+   "bytes": 22607,
+   "jurisdiction": "BC"
+  },
+  {
+   "path": "cities/MB.json",
+   "sha256": "c2dc4716b0b103d4d4ed0facedc69b0e00a3f5438c92e5259ff9f731c71c7e46",
+   "bytes": 6605,
+   "jurisdiction": "MB"
+  },
+  {
+   "path": "cities/NB.json",
+   "sha256": "1893d2ee143177a05857d496430a2503d6e965dad149ba3a3a03b6798cdafd12",
+   "bytes": 4311,
+   "jurisdiction": "NB"
+  },
+  {
+   "path": "cities/NL.json",
+   "sha256": "423af54ecacba6933b6ffa042aee277ec688a971aebd21d7c76e6b7abde5aabd",
+   "bytes": 4994,
+   "jurisdiction": "NL"
+  },
+  {
+   "path": "cities/NS.json",
+   "sha256": "c8cdac656cf3980b5466c7e3d562253dcd2d0c60a4b9aba7811bd8424c447f42",
+   "bytes": 4445,
+   "jurisdiction": "NS"
+  },
+  {
+   "path": "cities/ON.json",
+   "sha256": "2563b9f4d7d543071a9c798229ad6d3a595d3a70a4c1a0f2b2c9891571a1857e",
+   "bytes": 49656,
+   "jurisdiction": "ON"
+  },
+  {
+   "path": "cities/QC.json",
+   "sha256": "e5d244fb00ca6c628addec10ebb0425039721f70a819513d6f8245189e7ec1cf",
+   "bytes": 17815,
+   "jurisdiction": "QC"
+  },
+  {
+   "path": "cities/SK.json",
+   "sha256": "ba813acc987abc0c6a1319f845e34362492e2392c44ec6260bc9f275feb3b1b7",
+   "bytes": 12277,
+   "jurisdiction": "SK"
+  },
+  {
+   "path": "messages.json",
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2
+  },
+  {
+   "path": "parameters/ab.acfb-base/2026-07.json",
+   "sha256": "a4ab9d02b47a103e4edd369f27a775ac50d85315fc92bd10ffe87c303220cdc1",
+   "bytes": 462
+  },
+  {
+   "path": "parameters/ab.acfb-working/2026-07.json",
+   "sha256": "0a59265d770b581e6005733958d4e18b57f167a9cc4c34c72ada320188cd4792",
+   "bytes": 526
+  },
+  {
+   "path": "parameters/ab.calgary.fair-entry/2026-07.json",
+   "sha256": "f35480c4fab907913ad8b9e2337edf35922490735996a4a79af386768b7f192e",
+   "bytes": 410
+  },
+  {
+   "path": "parameters/ab.calgary.low-income-pass/2026-07.json",
+   "sha256": "09624bc43f1e91e09715a22bb3737923b6c7bc112ea966a90df61d0db5175c35",
+   "bytes": 407
+  },
+  {
+   "path": "parameters/ab.child-health-benefit/2026-07.json",
+   "sha256": "ef6af55b0d79427547662a3d926ccd9c67d64fad41add3b379a9393db22e81fa",
+   "bytes": 789
+  },
+  {
+   "path": "parameters/ab.edmonton.leisure-access/2026-07.json",
+   "sha256": "3ba56dbf11a3105bda3edd0c44466b6225721c8a8d0f231c583019f6ebd4d0ce",
+   "bytes": 750
+  },
+  {
+   "path": "parameters/ab.edmonton.ride-transit/2026-07.json",
+   "sha256": "60923eecef56cff0113549b75c8b392a563d2a9b9956b2288f6dd2503a207f36",
+   "bytes": 746
+  },
+  {
+   "path": "parameters/ab.lethbridge.fee-assistance/2026-07.json",
+   "sha256": "0d070b0a5ded180201e7449c50031b1cfa38af0ba3279efdc1cfe152e0ecc2d2",
+   "bytes": 584
+  },
+  {
+   "path": "parameters/ab.red-deer.fee-assistance/2026-07.json",
+   "sha256": "60f41e25163d7e50b074163d138836d8a62309febda14abcb095af536a5d985d",
+   "bytes": 750
+  },
+  {
+   "path": "parameters/ab.st-albert.subsidy/2026-07.json",
+   "sha256": "c32d714d698d6be70cd285dff405b94eac246a9176ce3dfab706f2504d9569da",
+   "bytes": 444
+  },
+  {
+   "path": "parameters/bc.abbotsford.subsidy/2026-07.json",
+   "sha256": "ddb06e4688699a708879a6c8794c5a86879e2aebcb304cb970372a070faf8f4a",
+   "bytes": 740
+  },
+  {
+   "path": "parameters/bc.affordable-child-care-benefit/2026-07.json",
+   "sha256": "365c00beb66bd25d2349fbcae8b7954a3ed815310813598fcf2af76c3c250d2e",
+   "bytes": 971
+  },
+  {
+   "path": "parameters/bc.burnaby.fair-play/2026-07.json",
+   "sha256": "072f3b6914f7289fa24aa3a3b23f7c500b9ef4b83246901a75ca593eb08ea61e",
+   "bytes": 650
+  },
+  {
+   "path": "parameters/bc.coquitlam.financial-assistance/2026-07.json",
+   "sha256": "c1c20619eaf8ebdb4a07b5c2c40b4058078b6f502ca9aec1b85e9324d69863ae",
+   "bytes": 822
+  },
+  {
+   "path": "parameters/bc.education-savings-grant/2026-07.json",
+   "sha256": "9725ae49df13db0dd6e4853886a30f94723a826749fc2451370c8ec93763b032",
+   "bytes": 326
+  },
+  {
+   "path": "parameters/bc.family-benefit/2026-07.json",
+   "sha256": "7f6e5e67cb91a31491f2fc9ab3276538f145f54a0cb950c72e4659fed0fc3668",
+   "bytes": 553
+  },
+  {
+   "path": "parameters/bc.greater-victoria.life/2026-07.json",
+   "sha256": "645672255c9ef2579fd56d2766fd538216c7844d31989047b5a95f0a8397fec6",
+   "bytes": 366
+  },
+  {
+   "path": "parameters/bc.healthy-kids/2026-07.json",
+   "sha256": "379b62b95169e0263a0f7442408a40da3ffc03999550ace9ac2451362a8c6196",
+   "bytes": 680
+  },
+  {
+   "path": "parameters/bc.kelowna.financial-assistance/2026-07.json",
+   "sha256": "68ff9e6b583971a5f64025e1bffa08a9d1f5534d57326c858df3a84bb614deb2",
+   "bytes": 760
+  },
+  {
+   "path": "parameters/bc.kidsport/2026-07.json",
+   "sha256": "93e2ff8612ad784edddcb25dbb5075579f657e0e7aad2ac184d34998b5b220be",
+   "bytes": 720
+  },
+  {
+   "path": "parameters/bc.nanaimo.leap/2026-07.json",
+   "sha256": "a22c309cebd877ae61586706867e44bf6bfd73a75ca51fbafe701204a61b8ff6",
+   "bytes": 402
+  },
+  {
+   "path": "parameters/bc.port-coquitlam.financial-assistance/2026-07.json",
+   "sha256": "531c295be8058aeafb535bca47e667ce2bf2012d26053bd121f7ef25a64c4345",
+   "bytes": 774
+  },
+  {
+   "path": "parameters/bc.renters-credit/2026.json",
+   "sha256": "da443fc176ac7a03649c7acda34057b2071685c967915e226e87de4b7e83e0f9",
+   "bytes": 340
+  },
+  {
+   "path": "parameters/bc.richmond.fee-subsidy/2026-07.json",
+   "sha256": "7a0c103d9c2ec2adc0dcccb929324c4528e4662149682802a243591340091326",
+   "bytes": 744
+  },
+  {
+   "path": "parameters/bc.surrey.leisure-access/2026-07.json",
+   "sha256": "03a901489bbe4854b62d7f111e5e1cedcf87b4b5d07ed8ebeb9cb6d374cf3f9d",
+   "bytes": 689
+  },
+  {
+   "path": "parameters/bc.vancouver.leisure-access/2026-07.json",
+   "sha256": "e00c27dfde153549febf1a00e1e3a6862f48d81768dca3e7e06070369439bb17",
+   "bytes": 385
+  },
+  {
+   "path": "parameters/fed.adoption-expenses/2026.json",
+   "sha256": "c1af4e3d1736ad6f3d5e147ebe56e6b66e45a2e62370054b0ab2216228921305",
+   "bytes": 883
+  },
+  {
+   "path": "parameters/fed.ccb/2026-07.json",
+   "sha256": "35de765a8a82ed96763f508befc3365d9ac3e4e22bd5b2b6150e752d4ee13e56",
+   "bytes": 811
+  },
+  {
+   "path": "parameters/fed.cesg/2026.json",
+   "sha256": "f23855f7994f875b5fd842372db2cf0a62428579b728a2b723c656a0c8182452",
+   "bytes": 758
+  },
+  {
+   "path": "parameters/fed.cgeb/2026-07.json",
+   "sha256": "4664280713646ceccd6e31a17719d174032fda7725911e9c7d8338cdc6f78d7a",
+   "bytes": 1445
+  },
+  {
+   "path": "parameters/fed.child-disability-benefit/2026-07.json",
+   "sha256": "3bfd0c71fd22620b2775b257b26ac002cc6c32b4ac617316761d434e4a84333f",
+   "bytes": 411
+  },
+  {
+   "path": "parameters/fed.clb/2026-07.json",
+   "sha256": "44922625c773158807fa15be0736cdcf56b83508432459aea13b0d942669f04f",
+   "bytes": 352
+  },
+  {
+   "path": "parameters/fed.cwb/2026.json",
+   "sha256": "13abcd1ba7398b802d359b9542127eb7ae6d7b2cc1d4e3516db4533866f8f9c2",
+   "bytes": 786
+  },
+  {
+   "path": "parameters/fed.ei-maternity-parental/2026-07.json",
+   "sha256": "97defef18dbac071941b86f6350a0ef58764e33a88e15056ccfbbec8fe023dbe",
+   "bytes": 548
+  },
+  {
+   "path": "parameters/fed.medical-expenses/2026.json",
+   "sha256": "6b08da41c2c7e089096758ff6ae1794e3fb39cb94175ccd14eb61ae355c2f6a6",
+   "bytes": 1292
+  },
+  {
+   "path": "parameters/fed.rdsp-bond/2026.json",
+   "sha256": "7a3cd6bb86495ec93f551aeb15420ac1abb0bf28904eeed9a29827aa73326d6f",
+   "bytes": 376
+  },
+  {
+   "path": "parameters/fed.rdsp-grant/2026.json",
+   "sha256": "e674b99d249971b211f2ef5e8eb72827bd276aae0195a37441ba8e87b001c8fe",
+   "bytes": 818
+  },
+  {
+   "path": "parameters/fed.student-grant-dependants/2026-07.json",
+   "sha256": "b659fd88e770b347b11a63f782e24bf267ba4ba0920d6068f103d0cc7b81e474",
+   "bytes": 555
+  },
+  {
+   "path": "parameters/mb.child-benefit/2026-07.json",
+   "sha256": "fd61720528f1d12268314034a9a92496542bc7f9ebb77eb5871f1662af18b30a",
+   "bytes": 362
+  },
+  {
+   "path": "parameters/mb.child-care-subsidy/2026-07.json",
+   "sha256": "f62de8cb27e4e83c9d30bc16dbfa4678b9197d5a8c5adfcaf736ce4d6f875941",
+   "bytes": 740
+  },
+  {
+   "path": "parameters/mb.disability-supports/2026-07.json",
+   "sha256": "399c7c2c5878d3099081d0a9c21778b6a12fb61b0d0dbc8fe6295ae05ae61b11",
+   "bytes": 742
+  },
+  {
+   "path": "parameters/mb.eia/2026-07.json",
+   "sha256": "d2a41232b07e6d9c566efbb5b8eec6443fca142bc790d9007fc5ef5468ff5eb6",
+   "bytes": 710
+  },
+  {
+   "path": "parameters/mb.fertility-credit/2026.json",
+   "sha256": "0a5f76b9b52a9c93ff9e853a158e2118ec6676e8bbcdbe47f874cd16c725131c",
+   "bytes": 377
+  },
+  {
+   "path": "parameters/mb.homeowners-affordability-credit/2026.json",
+   "sha256": "64764e66225d78e33801eff59b5635d1cd67d7216f734e505fc6ccd10e57c44c",
+   "bytes": 591
+  },
+  {
+   "path": "parameters/mb.rent-assist/2026-07.json",
+   "sha256": "4df67c11ef1c984222a63388fedcc77a0b707412ad8e10be1c33362caf753937",
+   "bytes": 547
+  },
+  {
+   "path": "parameters/mb.renters-affordability-credit/2026.json",
+   "sha256": "cf82ca1526c7db947f85e140ee856c0b564577eb33c3b319a16e8bef8808eb9f",
+   "bytes": 744
+  },
+  {
+   "path": "parameters/mb.seniors-school-tax-rebate/2026.json",
+   "sha256": "1e7bfa8576a0ce732d5dfaa0e2d16d796dcbec0be0598f866c3ec41327a5bf75",
+   "bytes": 694
+  },
+  {
+   "path": "parameters/mb.winnipeg.recreation-fee-assistance/2026-07.json",
+   "sha256": "e3f1209a63c0c621cf319753cb3cb4ffdbff13cb4b76273047555d9194f8a9d7",
+   "bytes": 738
+  },
+  {
+   "path": "parameters/mb.winnipeg.winnpass/2026-07.json",
+   "sha256": "65335cbc8a2e159ffa77b08c6131ea207c4d77ac4121dbfee01368548b122402",
+   "bytes": 466
+  },
+  {
+   "path": "parameters/nb.child-tax-benefit/2026-07.json",
+   "sha256": "56d10c495210095ffd648e1cdaa8e5eb0d40f7853ae4b4979dc4af6bd9b9aa90",
+   "bytes": 420
+  },
+  {
+   "path": "parameters/nb.healthy-smiles-clear-vision/2026-07.json",
+   "sha256": "f3020f484007b4978990e55a6c59040c574d7e38c04a10639efc2bbbd627a0f0",
+   "bytes": 547
+  },
+  {
+   "path": "parameters/nb.hst-credit/2026-07.json",
+   "sha256": "38d31b00b62f4b497bdfb49329c045706ae63ffa37f15aea3f2415037f6b5309",
+   "bytes": 529
+  },
+  {
+   "path": "parameters/nb.saint-john.pro-kids/2026-07.json",
+   "sha256": "9f095a6a7d5fc5e57499eb70a1c39670e1d61a9b60695c56c10ed8afa7676b7d",
+   "bytes": 742
+  },
+  {
+   "path": "parameters/nb.school-supplement/2026-07.json",
+   "sha256": "9528a92910ddfc5d9ea5200f8ad0cf6e820cfded800bef1ffc7cdf90faff82b5",
+   "bytes": 461
+  },
+  {
+   "path": "parameters/nb.working-income-supplement/2026-07.json",
+   "sha256": "0cc2a2bf10b91430cd3e0fb69d2abf5de7c624b0734d2cb54665fd24ea95460e",
+   "bytes": 481
+  },
+  {
+   "path": "parameters/nl.child-benefit/2026-07.json",
+   "sha256": "f39ed5996a919e5001b8f6b2ea01e30633217168ef4e5fae9d62d2e692733c81",
+   "bytes": 441
+  },
+  {
+   "path": "parameters/nl.child-care-subsidy/2026-07.json",
+   "sha256": "973d101272b033462189127ce2f9dfb33f1aef3ee6134f2aeadaf41c6a8aa57b",
+   "bytes": 740
+  },
+  {
+   "path": "parameters/nl.early-childhood-nutrition/2026-07.json",
+   "sha256": "4cf8c3fd934ed7749120bfe661a30a03fc30f79b31126a2ba68023b8d22f4cd4",
+   "bytes": 415
+  },
+  {
+   "path": "parameters/nl.income-supplement/2026-07.json",
+   "sha256": "c3d904c5085f2e323dfe8419d851dcc8bfff674fe708287aa6c023d163436e90",
+   "bytes": 1161
+  },
+  {
+   "path": "parameters/nl.seniors-benefit/2026-07.json",
+   "sha256": "6a9f5bf2f3ed07b1565f5f6796da08cb2f93b8c52cc08246bb3355ea47c66569",
+   "bytes": 621
+  },
+  {
+   "path": "parameters/nl.st-johns.financial-support/2026-07.json",
+   "sha256": "165270458bd4270cded88459d9037329c24b0da820d8d00905000ab31a88e577",
+   "bytes": 756
+  },
+  {
+   "path": "parameters/nl.st-johns.real/2026-07.json",
+   "sha256": "d9c6433363939ee4ff7ac9c89d017aa322c84a9af572a49d16ea476ddd59b9f0",
+   "bytes": 730
+  },
+  {
+   "path": "parameters/ns.affordable-living-credit/2026-07.json",
+   "sha256": "0c80264a9b6a5634b2def9d0076226462541dc85f8cd5b697461195f765adce5",
+   "bytes": 453
+  },
+  {
+   "path": "parameters/ns.child-benefit/2026-07.json",
+   "sha256": "9687840d3966c2dc3647538daa4031046dddd516460eeb13a7695fa887d28d1e",
+   "bytes": 527
+  },
+  {
+   "path": "parameters/ns.fertility-surrogacy-credit/2026.json",
+   "sha256": "501e0fac827ac6b05ba2bd069d6d33a1f457cffef9f066a93ccafc268c4409ce",
+   "bytes": 431
+  },
+  {
+   "path": "parameters/ns.halifax.recreation-access/2026-07.json",
+   "sha256": "c8eb8e01239a6160dcb6588a63b12f58c45a0a0d23c6f73b18b1a3cd335b497b",
+   "bytes": 680
+  },
+  {
+   "path": "parameters/nt.child-benefit/2026-07.json",
+   "sha256": "c06a26bc3efa05056b9b188362b46504c3ba78254f45ab13c5b54a8a1d0b4743",
+   "bytes": 787
+  },
+  {
+   "path": "parameters/nu.child-benefit/2026-07.json",
+   "sha256": "4839022024d468d0f7984161a97e5e8e8f60a89aa7c27e648685a5bc948fbad6",
+   "bytes": 398
+  },
+  {
+   "path": "parameters/on.aurora.fair-access/2026-07.json",
+   "sha256": "ae9f81c30721db5847d49b425c10aa57b178ae6b79debbb345ca03abff7cdb8f",
+   "bytes": 710
+  },
+  {
+   "path": "parameters/on.brampton.activeassist/2026-07.json",
+   "sha256": "9f3959ce5f295aff010fe558e5b507a5bfdd3e2f8bb5d18cc9a4a01d3ea0fc86",
+   "bytes": 746
+  },
+  {
+   "path": "parameters/on.care-credit/2026.json",
+   "sha256": "141f8ff7d447ddb1b4d969222cfe8134cbb731f916e2f9fc3e3d92063b550210",
+   "bytes": 1091
+  },
+  {
+   "path": "parameters/on.child-benefit/2026-07.json",
+   "sha256": "616622b57f34c9d6d73db9d329d955e75f34e2a75ff4fc392c4051d1a1e8d92f",
+   "bytes": 559
+  },
+  {
+   "path": "parameters/on.child-care-fee-subsidy/2026-07.json",
+   "sha256": "c0773b932ac7e07ab0f00cb56489a761b9f33daea4406d1b486632168e853eb6",
+   "bytes": 748
+  },
+  {
+   "path": "parameters/on.fertility-credit/2026.json",
+   "sha256": "a3dda09afa31f769875e4dff6fb977f04f8750fe029718ac41c799528ae46fda",
+   "bytes": 408
+  },
+  {
+   "path": "parameters/on.guelph.free-to-grow/2026-07.json",
+   "sha256": "91a9cd42854594d322b710db621f18e15410e653d022c5ce752e939f405cc0d0",
+   "bytes": 742
+  },
+  {
+   "path": "parameters/on.hamilton.fare-assist/2026-07.json",
+   "sha256": "953a39b7226f6faf7951d0de3f6b97a5a8667730a1ddbc3b5c0f7e13a2bd4650",
+   "bytes": 703
+  },
+  {
+   "path": "parameters/on.hamilton.recreation-assistance/2026-07.json",
+   "sha256": "0151f3a15d07097f1b800bd4cf80f32f3ce7369f14fbe5a7149ad3b200762f6c",
+   "bytes": 867
+  },
+  {
+   "path": "parameters/on.healthy-smiles/2026-07.json",
+   "sha256": "32f319d26816d79b5a19c0e74398df43518a16302a660ee06b8f7c130ff0c9c0",
+   "bytes": 366
+  },
+  {
+   "path": "parameters/on.kitchener.leisure-access/2026-07.json",
+   "sha256": "283c756cc92db1bd2e0d7a7cfe7838bf5480516763bb7b779f2c0538a9ea072d",
+   "bytes": 441
+  },
+  {
+   "path": "parameters/on.london.play-your-way/2026-07.json",
+   "sha256": "881e6c74e9056ccddfc037bafe6e785b531c8c4796a2bea401083b9501fedc10",
+   "bytes": 828
+  },
+  {
+   "path": "parameters/on.mississauga.activeassist/2026-07.json",
+   "sha256": "8f490bbbf7f5112bdc3cb9ad7589378b862808ed148c7d598dde1623ac90a979",
+   "bytes": 451
+  },
+  {
+   "path": "parameters/on.mississauga.affordable-transit/2026-07.json",
+   "sha256": "2eaf2a0188de8d439370b430cf20fa4bb975f91afc3a94d75ec991a047660768",
+   "bytes": 987
+  },
+  {
+   "path": "parameters/on.niagara-falls.fee-assistance/2026-07.json",
+   "sha256": "bf1e44dc5fe4f5a7131086ec332394eb3119b5d99c42cd65353722738a948e70",
+   "bytes": 609
+  },
+  {
+   "path": "parameters/on.oakville.recreation-connection/2026-07.json",
+   "sha256": "5664c8ae58d51468aea187bc509af9ebbb7dea52bfd275ddbd2a4a53f0d92088",
+   "bytes": 854
+  },
+  {
+   "path": "parameters/on.oshawa.recreation-fee-assistance/2026-07.json",
+   "sha256": "f3b291be4ab1f4b79418f6985b6dda1d425981d854120e19009271e49e90680e",
+   "bytes": 700
+  },
+  {
+   "path": "parameters/on.ottawa.equipass/2026-07.json",
+   "sha256": "2acbad8f6b7b11df5f26f79eee8a5359a955886f8072fa591db44e1995a631c9",
+   "bytes": 434
+  },
+  {
+   "path": "parameters/on.ottawa.hand-in-hand/2026-07.json",
+   "sha256": "3b063a97d42e04bcac65e5d39aa2c84cb8f118f3d9e03993a94b80be1c4246dc",
+   "bytes": 742
+  },
+  {
+   "path": "parameters/on.sales-tax-credit/2026-07.json",
+   "sha256": "06b512ee8f86ca0d92635fa7f627ee6a1588b135e8a02f01d2314e832e53165b",
+   "bytes": 449
+  },
+  {
+   "path": "parameters/on.toronto.fair-pass/2026-07.json",
+   "sha256": "6f4a4afc360f00f152b1a2d3437e8a9e969392626f818b9cdd6474c1d576531e",
+   "bytes": 479
+  },
+  {
+   "path": "parameters/on.toronto.welcome-policy/2026-07.json",
+   "sha256": "d456d4bfb41e42439edcbdf2dd0b0e8167f4d4262d532a1241d38f1b6766d0b5",
+   "bytes": 762
+  },
+  {
+   "path": "parameters/on.york-region.play/2026-07.json",
+   "sha256": "6ca306a83996c94dca78094a1865775d30a92fe227dd49006ce03d904afba9f3",
+   "bytes": 736
+  },
+  {
+   "path": "parameters/pe.child-benefit/2026-07.json",
+   "sha256": "786a744371faf63662740e79d54c6bf0a2dc7363417d34c9199e795256d0c13e",
+   "bytes": 520
+  },
+  {
+   "path": "parameters/pe.child-care-subsidy/2026-07.json",
+   "sha256": "abef8ee875771af4043e2100d3738a0fde597342a1154f8f7e29e6cd74dd4ec0",
+   "bytes": 740
+  },
+  {
+   "path": "parameters/pe.essentials-benefit/2026-07.json",
+   "sha256": "9385c2d751a47a7ee1ca8f0fd621ae7dac197d6951f39d28b056830b1058f8ec",
+   "bytes": 527
+  },
+  {
+   "path": "parameters/pe.family-health-benefit-drug/2026-07.json",
+   "sha256": "14ace2368d30af7262c56b94d3cc4b77e912a8f6bbb93e60c22a4ec86601a670",
+   "bytes": 963
+  },
+  {
+   "path": "parameters/pe.summer-food/2026-07.json",
+   "sha256": "d748bb29fca74fa0efa0e6bf58425bcc980c2a0d9c92b75e725d61b5992e412d",
+   "bytes": 726
+  },
+  {
+   "path": "parameters/qc.activities-credit/2026.json",
+   "sha256": "124250711ffd87369fbad56d06bfb8ba2d60324d85e9118e6b9412052a38d565",
+   "bytes": 448
+  },
+  {
+   "path": "parameters/qc.adoption-credit/2026.json",
+   "sha256": "96adf05f4ff9d304f897fa815388fba525599cf89540c71a6a437e84c35e6cfb",
+   "bytes": 404
+  },
+  {
+   "path": "parameters/qc.allocation-famille/2026.json",
+   "sha256": "fb30f773b608fa129d1cafd676de78a8f7b7dc8e2579884fe871682b3d9b5d80",
+   "bytes": 1385
+  },
+  {
+   "path": "parameters/qc.allocation-logement/2026-07.json",
+   "sha256": "e39699152822e7143653bffebd640d4e5e324040e39b5f6118c13aaa40557f3f",
+   "bytes": 1211
+  },
+  {
+   "path": "parameters/qc.childcare-credit/2026.json",
+   "sha256": "6b44661b8c38046c1216c708bfd671c079b1ac10504a30b94cf481a240432c5c",
+   "bytes": 1123
+  },
+  {
+   "path": "parameters/qc.gatineau.sto-income-fare/2026-07.json",
+   "sha256": "aa10f49f556c62157fe38292f07bdae216f65a86c0a3a1bf2147cf421a83a8b0",
+   "bytes": 752
+  },
+  {
+   "path": "parameters/qc.infertility-credit/2026.json",
+   "sha256": "a91feb7a3bc7c33a5a7089386ee8efb046a0744bb09802a87ff29a618a9230be",
+   "bytes": 8110
+  },
+  {
+   "path": "parameters/qc.qesi/2026.json",
+   "sha256": "8be5b04ce1081b752fcd6339c13dcbd4c3fc60d0c21039a4b7b245f4e55145d6",
+   "bytes": 1129
+  },
+  {
+   "path": "parameters/qc.quebec-city.cloth-diapers/2026.json",
+   "sha256": "9f98594c5381039ccbf29210a14e80497ae91872ee93445ee322abf324d49584",
+   "bytes": 598
+  },
+  {
+   "path": "parameters/qc.quebec-city.equimobilite/2026-07.json",
+   "sha256": "df31f6320cf495e8f5bc379747de94abf9124c03b32cfbd1151aa88602a8393a",
+   "bytes": 491
+  },
+  {
+   "path": "parameters/qc.rqap/2026-07.json",
+   "sha256": "45d59c0b7c91e4959f5c6c6002d9d699fe50258fa3b5fc3a84f1170ec42df986",
+   "bytes": 596
+  },
+  {
+   "path": "parameters/qc.solidarity-credit/2026-07.json",
+   "sha256": "22ea54a1452102b51a9dcc1ebe7b7349bac6c367e12580bda29f116ebb025482",
+   "bytes": 898
+  },
+  {
+   "path": "parameters/sk.active-families/2026.json",
+   "sha256": "5e30ccc84fd9e033fb2e9ac28d940b36121b5bec05c086ac5e59732cec78e659",
+   "bytes": 476
+  },
+  {
+   "path": "parameters/sk.employment-incentive/2026-07.json",
+   "sha256": "42ed1278596039299d5b775438fd6862a65ea7bed8b294ccb5e798f9a89d1443",
+   "bytes": 478
+  },
+  {
+   "path": "parameters/sk.family-health-benefits/2026-07.json",
+   "sha256": "3bbe7e3e1d19f0d59ec1c3516f0713faabf421ad1fd2905edb454deb41f60634",
+   "bytes": 748
+  },
+  {
+   "path": "parameters/sk.fertility-credit/2026.json",
+   "sha256": "43d0f5ccb19eeed3d67a31fb0caf6f8976b0f7822ed9fd8a18c8f74e906d7042",
+   "bytes": 436
+  },
+  {
+   "path": "parameters/sk.income-support/2026-07.json",
+   "sha256": "d5fe0bfa92683ae37ad45d6807e06c482c3ec86bb7e85bd76341ca95c0ebd729",
+   "bytes": 732
+  },
+  {
+   "path": "parameters/sk.low-income-credit/2026-07.json",
+   "sha256": "7faf9d1e577028261ad74121414d9ef9a2f27fb3513811c1bb662ab5ae07ac49",
+   "bytes": 606
+  },
+  {
+   "path": "parameters/sk.regina.affordable-access/2026-07.json",
+   "sha256": "d5bdb774cfb9c4bebef299cccb2de04a4ec94b74af8de12561eb98aeb2424b9b",
+   "bytes": 492
+  },
+  {
+   "path": "parameters/sk.saskatoon.leisure-access/2026-07.json",
+   "sha256": "aa263d5ac532b17c5522ac62dbc433e584a8bc9bfec83f7bf0b807ccbb5875b7",
+   "bytes": 577
+  },
+  {
+   "path": "parameters/sk.saskatoon.low-income-bus-pass/2026-07.json",
+   "sha256": "cf2f2d13b25082db5c5e122d696666908e6bfee4b4864d791d4b6b0469e96c95",
+   "bytes": 707
+  },
+  {
+   "path": "parameters/yt.child-benefit/2026-07.json",
+   "sha256": "66a37e8c8ace30fbe354679a70fefe274a3c94dc5c67a5b90f91da2168c9fca1",
+   "bytes": 692
+  },
+  {
+   "path": "parameters/yt.kids-recreation-fund/2026-07.json",
+   "sha256": "b5808faa73289c019c380753fb0543c9f0cbaf4892d56f3ffc7ee29b536d63dd",
+   "bytes": 336
+  },
+  {
+   "path": "programs/AB.json",
+   "sha256": "b9932af87b95dca1707dc41d91dd37e81db1f6e0301cafc72f5b8c5e9285bf58",
+   "bytes": 41192,
+   "jurisdiction": "AB"
+  },
+  {
+   "path": "programs/BC.json",
+   "sha256": "0a4d0539e1d786fedd7e4cb8010727cf830cdc7a97b5d52e5444134e052d1396",
+   "bytes": 63362,
+   "jurisdiction": "BC"
+  },
+  {
+   "path": "programs/federal.json",
+   "sha256": "cd4e49852dbc4a49375b880fbc21ab168b70014e3d002d8b4ac44293a70a0fdd",
+   "bytes": 224781,
+   "jurisdiction": "federal"
+  },
+  {
+   "path": "programs/MB.json",
+   "sha256": "58963ba45fa70d8bcd4bbc283875f4fa53f302eded77d7743b9d7c20e1d44c06",
+   "bytes": 47148,
+   "jurisdiction": "MB"
+  },
+  {
+   "path": "programs/NB.json",
+   "sha256": "7eb6cfe81606c43b7ec8307dfaaec4a6d3679f9f667e55e10e20314182f0f31f",
+   "bytes": 40601,
+   "jurisdiction": "NB"
+  },
+  {
+   "path": "programs/NL.json",
+   "sha256": "92ee3fa6c6e14f58a83e848b92fdc63833e32b5d87da67b24540c644ce52be76",
+   "bytes": 42352,
+   "jurisdiction": "NL"
+  },
+  {
+   "path": "programs/NS.json",
+   "sha256": "c1ad98b2b5097d3249ac41fe82e8c5b345dbc0879d017207687b7e57c91fee2e",
+   "bytes": 42945,
+   "jurisdiction": "NS"
+  },
+  {
+   "path": "programs/NT.json",
+   "sha256": "c42c4ef71a13c8fde9260071f9a6c27c09ba5ef0c53fe25beb1915460e675625",
+   "bytes": 14753,
+   "jurisdiction": "NT"
+  },
+  {
+   "path": "programs/NU.json",
+   "sha256": "9268616b60584527de1d16f7f29c9cd03a14383a1452e82d1dc956e4920b59f7",
+   "bytes": 10918,
+   "jurisdiction": "NU"
+  },
+  {
+   "path": "programs/ON.json",
+   "sha256": "2e0265d0bb7757e39ead1700fa8006a314aad49c18389a548ca7df76846bca4f",
+   "bytes": 82440,
+   "jurisdiction": "ON"
+  },
+  {
+   "path": "programs/PE.json",
+   "sha256": "af8aedc103c23f8e666ea9dc628d23b66d5ad983f8d0606dbaa6079f5570e7cc",
+   "bytes": 35531,
+   "jurisdiction": "PE"
+  },
+  {
+   "path": "programs/QC.json",
+   "sha256": "e767acf7cbd69405181770967e9df7505144c5c5c98d6e6fd2c2fd08e656608d",
+   "bytes": 151204,
+   "jurisdiction": "QC"
+  },
+  {
+   "path": "programs/SK.json",
+   "sha256": "df235a9a65e2a5112535d3f41e2abdc0f5e9e339fd46c6addfcb58d2de21e182",
+   "bytes": 44844,
+   "jurisdiction": "SK"
+  },
+  {
+   "path": "programs/YT.json",
+   "sha256": "5c3f71c033456a1c8173362de0881d7f5efad701bdc7e40ef3dead9df2eda831",
+   "bytes": 18396,
+   "jurisdiction": "YT"
+  },
+  {
+   "path": "questions.json",
+   "sha256": "b4d597bc44a29241ed18dcca3a33c8b310369ee9fee2821e71d4aeaea334c34e",
+   "bytes": 29724
+  },
+  {
+   "path": "reference/agencies.json",
+   "sha256": "b4f676c11ac6523ba9c5429a2f254df6a04389aedc32d06af851cb7e64afbe44",
+   "bytes": 4102
+  },
+  {
+   "path": "reference/back-claims.json",
+   "sha256": "eddccdd59346e4751af80a32cab3aa371aa8b5bc6f3f3002dc3fb5b3a76431cd",
+   "bytes": 7302
+  },
+  {
+   "path": "reference/call-topics.json",
+   "sha256": "830c9d2130fc0bbbc3cc4ca5bb74dca068de29587dd33c7df88b4981b8163722",
+   "bytes": 3307
+  },
+  {
+   "path": "reference/checklists.json",
+   "sha256": "eb68c25d322ea14b9ab1cdd94308070b61ed4d266a4538f3f77aed00a8748dd1",
+   "bytes": 5145
+  },
+  {
+   "path": "reference/cost-of-living.json",
+   "sha256": "8a6617f9cc222c178fe3b04791e65108ea2b679d6e48005607c6036c5ede5556",
+   "bytes": 366531
+  },
+  {
+   "path": "reference/delivery-domains.json",
+   "sha256": "68b20b4f2810c8f3854d609a68fe71f8e0813f42da24507730e8fe280f5ac9a0",
+   "bytes": 1323
+  },
+  {
+   "path": "reference/disputes.json",
+   "sha256": "b59e3ced8a5c9161d2268d94faae9e82a6cac2a896244e37e99fa42f2b91989e",
+   "bytes": 5377
+  },
+  {
+   "path": "reference/electricity.json",
+   "sha256": "bcf24bd02365ecb59d127d5bc004db205a0e488e7328f37a76e3ffc8c3c5353f",
+   "bytes": 4289
+  },
+  {
+   "path": "reference/home-buying.json",
+   "sha256": "579c21458f933d77282473d789a8fc5a6d7a1791b097f5ecd9626e1f95ca19df",
+   "bytes": 5805
+  },
+  {
+   "path": "reference/income-tax.json",
+   "sha256": "5948152e2e9f52f19c38686fdbea13435a280006e310b13f96745a500729c732",
+   "bytes": 39587
+  },
+  {
+   "path": "reference/land-transfer-tax.json",
+   "sha256": "54fa3ed96e3c55cd8ac01c089e1483f5b005ad0a5e6e64a81727c1a1a895510a",
+   "bytes": 20285
+  },
+  {
+   "path": "reference/leave-plans.json",
+   "sha256": "9f5f9eec11698119d12b5830d09aa41e6e2a6d7ca6b86ee9b7fd531fc98361e3",
+   "bytes": 2320
+  },
+  {
+   "path": "reference/minimum-wage.json",
+   "sha256": "e77b68a48dbd503b51975e67760d67e5f34746c1e6c4dd8bf6c9c19d7febe160",
+   "bytes": 11274
+  },
+  {
+   "path": "reference/municipalities.json",
+   "sha256": "e82f013f868f0766b8fc89ee622caa1128133d441050c7cab84f7fb9e707223f",
+   "bytes": 409653
+  },
+  {
+   "path": "reference/net-income.json",
+   "sha256": "e3fbb14c47001e999865e2cbef918e87d3253fbba5dc5d80dc54790068d1fcb7",
+   "bytes": 4282
+  },
+  {
+   "path": "reference/official-domains.json",
+   "sha256": "adfae88a69dfb29e49fb1ae7f68f247144cded14cd27916c793271c57f8e62ec",
+   "bytes": 1731
+  },
+  {
+   "path": "reference/payment-dates.json",
+   "sha256": "d2c4be7bcc54edfc2b3e4dd60e5e052a31467ae9ab09945a27e8b284ed27c770",
+   "bytes": 1174
+  },
+  {
+   "path": "reference/payroll.json",
+   "sha256": "1e97d4262b4aaaeecb8df6965707bba34d8a06f6004d692259767981b893dcf1",
+   "bytes": 2072
+  },
+  {
+   "path": "reference/program-figures.json",
+   "sha256": "51ef8d4ccc6117bf12cf320c22255fd943c06d454b3223fccf05602f3ad93e31",
+   "bytes": 140081
+  },
+  {
+   "path": "reference/property-tax.json",
+   "sha256": "f1259a10da0df94398cbdfca8f1a88976e10e5bad11f05a7c60bab3393efd774",
+   "bytes": 52480
+  },
+  {
+   "path": "reference/public-pensions.json",
+   "sha256": "23da73a68424ca8b1dea6f8d6f27673f4d0039916b197b6c13861718f7df2497",
+   "bytes": 5604
+  },
+  {
+   "path": "reference/registered-plans.json",
+   "sha256": "910b33dc4721f78635535bfaf5c198bf178c2156034f9ec451646a662f762e80",
+   "bytes": 3337
+  },
+  {
+   "path": "reference/sales-tax.json",
+   "sha256": "48e579d6629ed58664ace669b3f5d3fc80f87f7bc3f471ab2ee61bffb848f023",
+   "bytes": 1145
+  },
+  {
+   "path": "reference/savings-plans.json",
+   "sha256": "2e203a14546b85aa2d9b3887b3b1ae8f8cdc2a5f57c98385e445e9cd2f30299d",
+   "bytes": 1970
+  },
+  {
+   "path": "reference/situations.json",
+   "sha256": "232dd674e5eb573b2211305cfb1c45c34e571b3fa677e46fdce01f93ed4d7a38",
+   "bytes": 29894
+  },
+  {
+   "path": "reference/wages.json",
+   "sha256": "5cd72dda91b2e1ef3c424291510d9f56ff4adfa3b9d729db4ee7b163860c0360",
+   "bytes": 405007
+  }
+ ]
+}
