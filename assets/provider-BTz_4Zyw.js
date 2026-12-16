@@ -1,1 +1,0 @@
-import{k as e}from"./forms-CqJwEvst.js";async function t(){return(await e(async()=>{let{paddleProvider:e}=await import(`./paddle-CtOfl7GA.js`);return{paddleProvider:e}},[])).paddleProvider}var n=()=>({environment:`sandbox`,clientToken:``,prices:{}}).clientToken!==``&&!0;export{t as n,n as t};
