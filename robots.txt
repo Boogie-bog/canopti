@@ -1,0 +1,5 @@
+# Canopti: search engines and AI agents are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://canopti.ca/sitemap.xml

@@ -1,1 +1,1 @@
-Canopti 0.16.0, app commit 1678724, rules commit 2c9d08b, built 2026-12-16 17:32
+Canopti 0.17.0, app commit 68f31ff, rules commit 9eadfe8, built 2026-12-18 08:24

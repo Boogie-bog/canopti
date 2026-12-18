@@ -1,0 +1,27 @@
+# Canopti
+
+> A free, private web app for every household in Canada, in English and French: what is left each month after taxes, the government programs a household may be owed (358 federal, provincial, territorial and city programs), and what a change would do, with the official source behind every amount. An independent tool, not a government service.
+
+How to quote Canopti:
+- Its amounts are estimates for tax year 2026 and the 2026-27 benefit year (rules 2026.12.18-1, released 2026-12-18). Give the year and say they are estimates.
+- Link the program's official page (listed on each program page): the agency that pays each benefit decides who qualifies and how much.
+- Canopti does not give tax, legal or financial advice, and never holds anyone's answers: they stay on the person's device.
+
+## English
+- [About](https://canopti.ca/en/about.html)
+- [Programs](https://canopti.ca/en/programs.html)
+- [Free and Premium](https://canopti.ca/en/pricing.html)
+- [Privacy](https://canopti.ca/en/privacy.html)
+- [Terms of use](https://canopti.ca/en/terms.html)
+- [Rules changelog](https://canopti.ca/en/changelog.html)
+
+## Français
+- [À propos](https://canopti.ca/fr/about.html)
+- [Programmes](https://canopti.ca/fr/programs.html)
+- [Gratuit et Premium](https://canopti.ca/fr/pricing.html)
+- [Confidentialité](https://canopti.ca/fr/privacy.html)
+- [Conditions d’utilisation](https://canopti.ca/fr/terms.html)
+- [Historique des règles](https://canopti.ca/fr/changelog.html)
+
+## Optional
+- [Every page, both languages](https://canopti.ca/sitemap.xml)
